@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "hideitems",
+  "version": "${version}",
+  "name": "Hide Ground Items",
+  "description": "Hides dropped items on the ground. Toggle on/off with a key (default: H).",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.hideitems.HideItemsClient"] },
+  "mixins": ["hideitems.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
